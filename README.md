@@ -2,6 +2,9 @@
 
 A small project from the KuzaDev Docker challenge. It uses Docker Compose to run two containers together from a single file.
 
+![Website running with Docker Compose](day4-website.png)
+
+
 ## What's inside
 
 - `index.html`: a simple welcome page
